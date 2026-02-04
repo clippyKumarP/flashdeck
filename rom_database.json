@@ -1,0 +1,25 @@
+{
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android_version": "14",
+      "official_source": "https://lineageos.org",
+      "required_firmware": "Vendor firmware v2.3",
+      "stability_notes": "Stable nightly builds with regular updates."
+    },
+    {
+      "name": "Pixel Experience",
+      "android_version": "13",
+      "official_source": "https://download.pixelexperience.org",
+      "required_firmware": "Firmware v1.9",
+      "stability_notes": "Stable release with Google apps bundled."
+    },
+    {
+      "name": "crDroid",
+      "android_version": "14",
+      "official_source": "https://crdroid.net",
+      "required_firmware": "Firmware v2.1",
+      "stability_notes": "Feature-rich build; confirm device support before flashing."
+    }
+  ]
+}
